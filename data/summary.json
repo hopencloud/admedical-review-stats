@@ -6,8 +6,7 @@
   "source_generated_at": "2026-12-28T09:26:23.727032+09:00",
   "source": {
     "name": "admedical",
-    "url": "https://www.admedical.co.kr/",
-    "statistics_repository": "https://github.com/hopencloud/admedical-website"
+    "url": "https://www.admedical.co.kr/"
   },
   "coverage": {
     "first_date": "2025-12-12",
