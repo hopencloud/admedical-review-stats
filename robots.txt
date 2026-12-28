@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hopencloud.github.io/admedical-review-stats/sitemap.xml
