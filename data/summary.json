@@ -1,0 +1,853 @@
+{
+  "report_title": "2025–2026 대한의사협회 의료광고 심의 통계 요약 리포트",
+  "canonical_url": "https://hopencloud.github.io/admedical-review-stats/",
+  "repository": "https://github.com/hopencloud/admedical-review-stats",
+  "as_of_date": "2026-12-28",
+  "source_generated_at": "2026-12-28T09:26:23.727032+09:00",
+  "source": {
+    "name": "admedical",
+    "url": "https://www.admedical.co.kr/",
+    "statistics_repository": "https://github.com/hopencloud/admedical-website"
+  },
+  "coverage": {
+    "first_date": "2025-12-12",
+    "last_date": "2026-12-28",
+    "total_ads": 21783
+  },
+  "indicators": {
+    "total_ads": 21783,
+    "last_month_ads": 1796,
+    "last_month_period": "2026-11-01~2026-11-30",
+    "this_month_ads": 1526,
+    "this_month_period": "2026-12-01~2026-12-28",
+    "last_week_ads": 284,
+    "last_week_period": "2026-12-21~2026-12-27",
+    "prev_week_ads": 409,
+    "prev_week_period": "2026-12-14~2026-12-20",
+    "last_week_delta": -125,
+    "last_week_delta_pct": -30.6,
+    "most_recent_review_day": {
+      "date": "2026-12-24",
+      "ads": 26,
+      "pending": true
+    },
+    "chart_30d_total": 1589,
+    "chart_30d_active_days": 20,
+    "chart_30d_active_day_avg": 79.5,
+    "chart_30d_peak": {
+      "date": "2026-12-04",
+      "ads": 133
+    },
+    "dept_mentions_total": 6341
+  },
+  "monthly_2026": [
+    {
+      "month": "2026-02",
+      "period_start": "2026-02-01",
+      "period_end": "2026-02-28",
+      "ads_count": 1505,
+      "is_partial": false
+    },
+    {
+      "month": "2026-03",
+      "period_start": "2026-03-01",
+      "period_end": "2026-03-31",
+      "ads_count": 1796,
+      "is_partial": false
+    },
+    {
+      "month": "2026-04",
+      "period_start": "2026-04-01",
+      "period_end": "2026-04-30",
+      "ads_count": 1854,
+      "is_partial": false
+    },
+    {
+      "month": "2026-05",
+      "period_start": "2026-05-01",
+      "period_end": "2026-05-31",
+      "ads_count": 1493,
+      "is_partial": false
+    },
+    {
+      "month": "2026-06",
+      "period_start": "2026-06-01",
+      "period_end": "2026-06-30",
+      "ads_count": 1837,
+      "is_partial": false
+    },
+    {
+      "month": "2026-07",
+      "period_start": "2026-07-01",
+      "period_end": "2026-07-31",
+      "ads_count": 1837,
+      "is_partial": false
+    },
+    {
+      "month": "2026-08",
+      "period_start": "2026-08-01",
+      "period_end": "2026-08-31",
+      "ads_count": 1849,
+      "is_partial": false
+    },
+    {
+      "month": "2026-09",
+      "period_start": "2026-09-01",
+      "period_end": "2026-09-30",
+      "ads_count": 1567,
+      "is_partial": false
+    },
+    {
+      "month": "2026-10",
+      "period_start": "2026-10-01",
+      "period_end": "2026-10-31",
+      "ads_count": 1498,
+      "is_partial": false
+    },
+    {
+      "month": "2026-11",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "ads_count": 1796,
+      "is_partial": false
+    },
+    {
+      "month": "2026-12",
+      "period_start": "2026-12-01",
+      "period_end": "2026-12-28",
+      "ads_count": 1526,
+      "is_partial": true
+    }
+  ],
+  "top_expressions_2026_11": [
+    {
+      "rank": 1,
+      "expression": "리프팅",
+      "count": 200,
+      "pct": 11.1
+    },
+    {
+      "rank": 2,
+      "expression": "전문의",
+      "count": 144,
+      "pct": 8.0
+    },
+    {
+      "rank": 3,
+      "expression": "정형외과",
+      "count": 85,
+      "pct": 4.7
+    },
+    {
+      "rank": 4,
+      "expression": "건강검진",
+      "count": 75,
+      "pct": 4.2
+    },
+    {
+      "rank": 5,
+      "expression": "야간진료",
+      "count": 70,
+      "pct": 3.9
+    },
+    {
+      "rank": 6,
+      "expression": "보톡스시술",
+      "count": 63,
+      "pct": 3.5
+    },
+    {
+      "rank": 7,
+      "expression": "여드름",
+      "count": 53,
+      "pct": 3.0
+    },
+    {
+      "rank": 8,
+      "expression": "비수술",
+      "count": 52,
+      "pct": 2.9
+    },
+    {
+      "rank": 9,
+      "expression": "레이저제모",
+      "count": 50,
+      "pct": 2.8
+    },
+    {
+      "rank": 10,
+      "expression": "스마일수술",
+      "count": 41,
+      "pct": 2.3
+    },
+    {
+      "rank": 11,
+      "expression": "도수치료",
+      "count": 38,
+      "pct": 2.1
+    },
+    {
+      "rank": 12,
+      "expression": "성형외과",
+      "count": 38,
+      "pct": 2.1
+    },
+    {
+      "rank": 13,
+      "expression": "내시경",
+      "count": 37,
+      "pct": 2.1
+    },
+    {
+      "rank": 14,
+      "expression": "레이저토닝",
+      "count": 37,
+      "pct": 2.1
+    },
+    {
+      "rank": 15,
+      "expression": "백내장",
+      "count": 30,
+      "pct": 1.7
+    },
+    {
+      "rank": 16,
+      "expression": "어지럼증",
+      "count": 30,
+      "pct": 1.7
+    },
+    {
+      "rank": 17,
+      "expression": "종합검진",
+      "count": 28,
+      "pct": 1.6
+    },
+    {
+      "rank": 18,
+      "expression": "모발이식",
+      "count": 27,
+      "pct": 1.5
+    },
+    {
+      "rank": 19,
+      "expression": "안티에이징",
+      "count": 27,
+      "pct": 1.5
+    },
+    {
+      "rank": 20,
+      "expression": "통증치료",
+      "count": 26,
+      "pct": 1.4
+    }
+  ],
+  "top_expressions_2026_12": [
+    {
+      "rank": 1,
+      "expression": "리프팅",
+      "count": 121,
+      "pct": 7.9
+    },
+    {
+      "rank": 2,
+      "expression": "전문의",
+      "count": 96,
+      "pct": 6.3
+    },
+    {
+      "rank": 3,
+      "expression": "정형외과",
+      "count": 68,
+      "pct": 4.5
+    },
+    {
+      "rank": 4,
+      "expression": "비수술",
+      "count": 55,
+      "pct": 3.6
+    },
+    {
+      "rank": 5,
+      "expression": "비수술치료",
+      "count": 54,
+      "pct": 3.5
+    },
+    {
+      "rank": 6,
+      "expression": "여드름",
+      "count": 54,
+      "pct": 3.5
+    },
+    {
+      "rank": 7,
+      "expression": "진료시간",
+      "count": 54,
+      "pct": 3.5
+    },
+    {
+      "rank": 8,
+      "expression": "야간진료",
+      "count": 51,
+      "pct": 3.3
+    },
+    {
+      "rank": 9,
+      "expression": "건강검진",
+      "count": 47,
+      "pct": 3.1
+    },
+    {
+      "rank": 10,
+      "expression": "레이저",
+      "count": 42,
+      "pct": 2.8
+    },
+    {
+      "rank": 11,
+      "expression": "보톡스시술",
+      "count": 41,
+      "pct": 2.7
+    },
+    {
+      "rank": 12,
+      "expression": "정형외과진료",
+      "count": 39,
+      "pct": 2.6
+    },
+    {
+      "rank": 13,
+      "expression": "도수치료",
+      "count": 34,
+      "pct": 2.2
+    },
+    {
+      "rank": 14,
+      "expression": "백내장",
+      "count": 30,
+      "pct": 2.0
+    },
+    {
+      "rank": 15,
+      "expression": "통증치료",
+      "count": 30,
+      "pct": 2.0
+    },
+    {
+      "rank": 16,
+      "expression": "스마일수술",
+      "count": 29,
+      "pct": 1.9
+    },
+    {
+      "rank": 17,
+      "expression": "모발이식",
+      "count": 21,
+      "pct": 1.4
+    },
+    {
+      "rank": 18,
+      "expression": "수면다원검사",
+      "count": 21,
+      "pct": 1.4
+    },
+    {
+      "rank": 19,
+      "expression": "인공관절수술",
+      "count": 18,
+      "pct": 1.2
+    },
+    {
+      "rank": 20,
+      "expression": "재활치료",
+      "count": 18,
+      "pct": 1.2
+    }
+  ],
+  "top_expressions_last_week": [
+    {
+      "rank": 1,
+      "expression": "정형외과",
+      "count": 24,
+      "pct": 8.5
+    },
+    {
+      "rank": 2,
+      "expression": "전문의",
+      "count": 21,
+      "pct": 7.4
+    },
+    {
+      "rank": 3,
+      "expression": "진료중",
+      "count": 21,
+      "pct": 7.4
+    },
+    {
+      "rank": 4,
+      "expression": "정형외과진료",
+      "count": 14,
+      "pct": 4.9
+    },
+    {
+      "rank": 5,
+      "expression": "도수치료",
+      "count": 13,
+      "pct": 4.6
+    },
+    {
+      "rank": 6,
+      "expression": "비수술",
+      "count": 11,
+      "pct": 3.9
+    },
+    {
+      "rank": 7,
+      "expression": "통증치료",
+      "count": 11,
+      "pct": 3.9
+    },
+    {
+      "rank": 8,
+      "expression": "신경외과진료",
+      "count": 10,
+      "pct": 3.5
+    },
+    {
+      "rank": 9,
+      "expression": "비수술치료",
+      "count": 7,
+      "pct": 2.5
+    },
+    {
+      "rank": 10,
+      "expression": "건강검진",
+      "count": 7,
+      "pct": 2.5
+    },
+    {
+      "rank": 11,
+      "expression": "녹내장",
+      "count": 7,
+      "pct": 2.5
+    },
+    {
+      "rank": 12,
+      "expression": "백내장",
+      "count": 7,
+      "pct": 2.5
+    },
+    {
+      "rank": 13,
+      "expression": "스마일 수술",
+      "count": 6,
+      "pct": 2.1
+    },
+    {
+      "rank": 14,
+      "expression": "안면윤곽",
+      "count": 6,
+      "pct": 2.1
+    },
+    {
+      "rank": 15,
+      "expression": "피부과 진료",
+      "count": 6,
+      "pct": 2.1
+    },
+    {
+      "rank": 16,
+      "expression": "가슴성형",
+      "count": 5,
+      "pct": 1.8
+    },
+    {
+      "rank": 17,
+      "expression": "레이저",
+      "count": 5,
+      "pct": 1.8
+    },
+    {
+      "rank": 18,
+      "expression": "비수술 통증치료",
+      "count": 5,
+      "pct": 1.8
+    },
+    {
+      "rank": 19,
+      "expression": "수면다원검사",
+      "count": 4,
+      "pct": 1.4
+    },
+    {
+      "rank": 20,
+      "expression": "365일진료",
+      "count": 4,
+      "pct": 1.4
+    }
+  ],
+  "dept_mentions": [
+    {
+      "dept": "정형외과",
+      "slug": "orthopedics",
+      "ads_analyzed": 1511,
+      "share_pct": 23.8,
+      "top5": [
+        {
+          "expression": "전문의",
+          "count": 366,
+          "pct_in_dept": 24.2
+        },
+        {
+          "expression": "신경외과",
+          "count": 334,
+          "pct_in_dept": 22.1
+        },
+        {
+          "expression": "야간진료",
+          "count": 293,
+          "pct_in_dept": 19.4
+        },
+        {
+          "expression": "정형외과진료",
+          "count": 273,
+          "pct_in_dept": 18.1
+        },
+        {
+          "expression": "정형외과 전문의",
+          "count": 270,
+          "pct_in_dept": 17.9
+        }
+      ]
+    },
+    {
+      "dept": "내과",
+      "slug": "internal-medicine",
+      "ads_analyzed": 1181,
+      "share_pct": 18.6,
+      "top5": [
+        {
+          "expression": "건강검진",
+          "count": 293,
+          "pct_in_dept": 24.8
+        },
+        {
+          "expression": "내과진료",
+          "count": 253,
+          "pct_in_dept": 21.4
+        },
+        {
+          "expression": "내시경",
+          "count": 203,
+          "pct_in_dept": 17.2
+        },
+        {
+          "expression": "정형외과",
+          "count": 197,
+          "pct_in_dept": 16.7
+        },
+        {
+          "expression": "전문의",
+          "count": 190,
+          "pct_in_dept": 16.1
+        }
+      ]
+    },
+    {
+      "dept": "피부과",
+      "slug": "dermatology",
+      "ads_analyzed": 935,
+      "share_pct": 14.7,
+      "top5": [
+        {
+          "expression": "리프팅",
+          "count": 317,
+          "pct_in_dept": 33.9
+        },
+        {
+          "expression": "전문의",
+          "count": 213,
+          "pct_in_dept": 22.8
+        },
+        {
+          "expression": "피부과 전문의",
+          "count": 203,
+          "pct_in_dept": 21.7
+        },
+        {
+          "expression": "진료과목",
+          "count": 189,
+          "pct_in_dept": 20.2
+        },
+        {
+          "expression": "여드름",
+          "count": 167,
+          "pct_in_dept": 17.9
+        }
+      ]
+    },
+    {
+      "dept": "성형외과",
+      "slug": "plastic-surgery",
+      "ads_analyzed": 612,
+      "share_pct": 9.7,
+      "top5": [
+        {
+          "expression": "전문의",
+          "count": 242,
+          "pct_in_dept": 39.5
+        },
+        {
+          "expression": "성형외과 전문의",
+          "count": 231,
+          "pct_in_dept": 37.7
+        },
+        {
+          "expression": "리프팅",
+          "count": 107,
+          "pct_in_dept": 17.5
+        },
+        {
+          "expression": "눈성형",
+          "count": 81,
+          "pct_in_dept": 13.2
+        },
+        {
+          "expression": "코성형",
+          "count": 61,
+          "pct_in_dept": 10.0
+        }
+      ]
+    },
+    {
+      "dept": "신경외과",
+      "slug": "neurosurgery",
+      "ads_analyzed": 532,
+      "share_pct": 8.4,
+      "top5": [
+        {
+          "expression": "정형외과",
+          "count": 365,
+          "pct_in_dept": 68.6
+        },
+        {
+          "expression": "마취통증의학과",
+          "count": 171,
+          "pct_in_dept": 32.1
+        },
+        {
+          "expression": "정형외과 신경외과",
+          "count": 163,
+          "pct_in_dept": 30.6
+        },
+        {
+          "expression": "재활의학과",
+          "count": 147,
+          "pct_in_dept": 27.6
+        },
+        {
+          "expression": "전문의",
+          "count": 114,
+          "pct_in_dept": 21.4
+        }
+      ]
+    },
+    {
+      "dept": "안과",
+      "slug": "ophthalmology",
+      "ads_analyzed": 425,
+      "share_pct": 6.7,
+      "top5": [
+        {
+          "expression": "백내장",
+          "count": 130,
+          "pct_in_dept": 30.6
+        },
+        {
+          "expression": "안과전문의",
+          "count": 100,
+          "pct_in_dept": 23.5
+        },
+        {
+          "expression": "녹내장",
+          "count": 86,
+          "pct_in_dept": 20.2
+        },
+        {
+          "expression": "스마일수술",
+          "count": 86,
+          "pct_in_dept": 20.2
+        },
+        {
+          "expression": "드림렌즈",
+          "count": 82,
+          "pct_in_dept": 19.3
+        }
+      ]
+    },
+    {
+      "dept": "재활의학과",
+      "slug": "rehabilitation",
+      "ads_analyzed": 343,
+      "share_pct": 5.4,
+      "top5": [
+        {
+          "expression": "정형외과",
+          "count": 201,
+          "pct_in_dept": 58.6
+        },
+        {
+          "expression": "신경외과",
+          "count": 143,
+          "pct_in_dept": 41.7
+        },
+        {
+          "expression": "마취통증의학과",
+          "count": 137,
+          "pct_in_dept": 39.9
+        },
+        {
+          "expression": "전문의",
+          "count": 100,
+          "pct_in_dept": 29.2
+        },
+        {
+          "expression": "진료과목",
+          "count": 90,
+          "pct_in_dept": 26.2
+        }
+      ]
+    },
+    {
+      "dept": "산부인과",
+      "slug": "obstetrics",
+      "ads_analyzed": 269,
+      "share_pct": 4.2,
+      "top5": [
+        {
+          "expression": "전문의",
+          "count": 82,
+          "pct_in_dept": 30.5
+        },
+        {
+          "expression": "산부인과 전문의",
+          "count": 77,
+          "pct_in_dept": 28.6
+        },
+        {
+          "expression": "여의사",
+          "count": 51,
+          "pct_in_dept": 19.0
+        },
+        {
+          "expression": "여성검진",
+          "count": 34,
+          "pct_in_dept": 12.6
+        },
+        {
+          "expression": "영상의학과",
+          "count": 31,
+          "pct_in_dept": 11.5
+        }
+      ]
+    },
+    {
+      "dept": "비뇨의학과",
+      "slug": "urology",
+      "ads_analyzed": 214,
+      "share_pct": 3.4,
+      "top5": [
+        {
+          "expression": "전문의",
+          "count": 101,
+          "pct_in_dept": 47.2
+        },
+        {
+          "expression": "비뇨의학과 전문의",
+          "count": 99,
+          "pct_in_dept": 46.3
+        },
+        {
+          "expression": "요로결석",
+          "count": 69,
+          "pct_in_dept": 32.2
+        },
+        {
+          "expression": "전립선",
+          "count": 58,
+          "pct_in_dept": 27.1
+        },
+        {
+          "expression": "전립선비대증",
+          "count": 38,
+          "pct_in_dept": 17.8
+        }
+      ]
+    },
+    {
+      "dept": "이비인후과",
+      "slug": "ent",
+      "ads_analyzed": 171,
+      "share_pct": 2.7,
+      "top5": [
+        {
+          "expression": "전문의",
+          "count": 53,
+          "pct_in_dept": 31.0
+        },
+        {
+          "expression": "이비인후과 전문의",
+          "count": 43,
+          "pct_in_dept": 25.1
+        },
+        {
+          "expression": "소아청소년과",
+          "count": 36,
+          "pct_in_dept": 21.1
+        },
+        {
+          "expression": "정형외과",
+          "count": 29,
+          "pct_in_dept": 17.0
+        },
+        {
+          "expression": "코골이",
+          "count": 29,
+          "pct_in_dept": 17.0
+        }
+      ]
+    },
+    {
+      "dept": "소아청소년과",
+      "slug": "pediatrics",
+      "ads_analyzed": 148,
+      "share_pct": 2.3,
+      "top5": [
+        {
+          "expression": "정형외과",
+          "count": 39,
+          "pct_in_dept": 26.4
+        },
+        {
+          "expression": "이비인후과",
+          "count": 36,
+          "pct_in_dept": 24.3
+        },
+        {
+          "expression": "전문의",
+          "count": 29,
+          "pct_in_dept": 19.6
+        },
+        {
+          "expression": "피부과",
+          "count": 28,
+          "pct_in_dept": 18.9
+        },
+        {
+          "expression": "마취통증의학과",
+          "count": 25,
+          "pct_in_dept": 16.9
+        }
+      ]
+    }
+  ]
+}

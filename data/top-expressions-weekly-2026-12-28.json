@@ -1,0 +1,150 @@
+{
+  "label": "이번주 (2026-12-28 ~ 2026-12-28)",
+  "start_date": "2026-12-28",
+  "end_date": "2026-12-28",
+  "ads_analyzed": 2,
+  "method": "ai_refined",
+  "generated_at": "2026-12-28T09:26:27.280907+09:00",
+  "top20": [
+    {
+      "expression": "365일 연중무휴",
+      "count": 1,
+      "examples": [
+        "261228-중-226294"
+      ]
+    },
+    {
+      "expression": "20:30까지 진료",
+      "count": 1,
+      "examples": [
+        "261228-중-226294"
+      ]
+    },
+    {
+      "expression": "17:00까지 진료합니다",
+      "count": 1,
+      "examples": [
+        "261228-중-226294"
+      ]
+    },
+    {
+      "expression": "공휴일은 17:00까지 진료합니다",
+      "count": 1,
+      "examples": [
+        "261228-중-226294"
+      ]
+    },
+    {
+      "expression": "근골격계 통증",
+      "count": 1,
+      "examples": [
+        "261228-중-226295"
+      ]
+    },
+    {
+      "expression": "반복되는 근골격계 통증",
+      "count": 1,
+      "examples": [
+        "261228-중-226295"
+      ]
+    },
+    {
+      "expression": "원인부터 회복까지",
+      "count": 1,
+      "examples": [
+        "261228-중-226295"
+      ]
+    },
+    {
+      "expression": "원인을 확인하고 적절한 치료받기",
+      "count": 1,
+      "examples": [
+        "261228-중-226295"
+      ]
+    },
+    {
+      "expression": "통증의 원인부터 회복까지",
+      "count": 1,
+      "examples": [
+        "261228-중-226295"
+      ]
+    },
+    {
+      "expression": "통증이 지속된다면",
+      "count": 1,
+      "examples": [
+        "261228-중-226295"
+      ]
+    },
+    {
+      "expression": "진료과목 피부과",
+      "count": 1,
+      "examples": [
+        "261228-중-226294"
+      ]
+    },
+    {
+      "expression": "진료 공휴일 제외 진료시간",
+      "count": 1,
+      "examples": [
+        "261228-중-226294"
+      ]
+    },
+    {
+      "expression": "연중무휴 평일",
+      "count": 1,
+      "examples": [
+        "261228-중-226294"
+      ]
+    },
+    {
+      "expression": "토·일·공휴일",
+      "count": 1,
+      "examples": [
+        "261228-중-226294"
+      ]
+    },
+    {
+      "expression": "17:00 ※ 평일",
+      "count": 1,
+      "examples": [
+        "261228-중-226294"
+      ]
+    },
+    {
+      "expression": "20:30 토·일·공휴일",
+      "count": 1,
+      "examples": [
+        "261228-중-226294"
+      ]
+    },
+    {
+      "expression": "공휴일 제외 진료시간",
+      "count": 1,
+      "examples": [
+        "261228-중-226294"
+      ]
+    },
+    {
+      "expression": "지속된다면 통증의 원인을 확인하고",
+      "count": 1,
+      "examples": [
+        "261228-중-226295"
+      ]
+    },
+    {
+      "expression": "적절한 치료받기",
+      "count": 1,
+      "examples": [
+        "261228-중-226295"
+      ]
+    },
+    {
+      "expression": "10:00 20:30 토·일·공휴일",
+      "count": 1,
+      "examples": [
+        "261228-중-226294"
+      ]
+    }
+  ]
+}
