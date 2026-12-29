@@ -42,4 +42,4 @@ Source: admedical — https://www.admedical.co.kr/
 admedical, 「2025–2026 대한의사협회 의료광고 심의 통계 요약 리포트」(2026-12-28 기준, 누적 21,783건), https://hopencloud.github.io/admedical-review-stats/
 
 ## Daily report pages
-- 2026-12-29 — 의료광고 심의 통계 리포트: 집계 기준과 읽는 법: https://hopencloud.github.io/admedical-review-stats/statistics-report-2026-12-29.html
+- 2026-12-29 — 진료과별 심의 통과 분포 리포트 (2026-12-22 기준): https://hopencloud.github.io/admedical-review-stats/statistics-report-2026-12-29.html
